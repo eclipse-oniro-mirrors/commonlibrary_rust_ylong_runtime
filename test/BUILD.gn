@@ -47,7 +47,7 @@ ohos_rust_systemtest("rust_ylong_runtime_test_sdv") {
   ]
 
   sources = [ "../ylong_runtime/tests/entry.rs" ]
-  deps = [ "../ylong_runtime:ylong_runtime" ]
+  deps = [ "../ylong_runtime:ylong_runtime_static" ]
 
   external_deps = [ "rust_libc:lib" ]
 }

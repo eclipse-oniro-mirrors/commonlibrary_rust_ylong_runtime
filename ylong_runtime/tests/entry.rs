@@ -15,6 +15,10 @@
 #![allow(unexpected_cfgs)]
 #![cfg(gn_test)]
 
+// The sdv systemtest exercises internal APIs, so link the static rlib and
+// alias its crate name so `use ylong_runtime::...` keeps resolving.
+extern crate ylong_runtime_static as ylong_runtime;
+
 mod async_buf_read;
 mod async_buf_write;
 mod async_dir;
